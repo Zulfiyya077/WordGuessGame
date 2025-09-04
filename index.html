@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game">
+
+        <div class="lang">
+            <button class="btn-lang active" onclick="switchLang('en')" id="enBtn">
+                English
+            </button>
+            <button class="btn-lang" onclick="switchLang('az')" id="azBtn">
+                Azərbaycan
+            </button>
+        </div>
+
+        <h1 id="title">Word Guessing Game</h1>
+
+
+        <div id="word" class="word">_ _ _ _ _</div>
+
+
+        <div class="info">
+            <div class="lives">
+                <span id="livesText">Lives:</span>
+                <span id="livesCount">5</span>
+            </div>
+            <div class="guessed">
+                <span id="guessedText">Guessed:</span>
+                <span id="guessedCount">0</span>
+            </div>
+        </div>
+
+
+        <div class="input">
+            <input type="text" id="letter" maxlength="1" placeholder="Letter">
+            <button onclick="guess()" id="guessBtn" class="btn-main">
+                Guess
+            </button>
+        </div>
+
+
+        <div class="letters" id="letters">
+            <span class="no-letters">No letters yet</span>
+        </div>
+
+
+        <div id="msg" class="msg">Enter a letter and guess!</div>
+
+
+        <button onclick="newGame()" id="newBtn" class="btn-new" style="display:none;">
+            New Game
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
